@@ -736,34 +736,112 @@
                     <!-- ************** -->
 
                     <!--
-                        Enlace hacia el Proyecto Final.
-                        target="_blank" hace que se abra en una nueva pestaña.
-                        rel="noopener" agrega una medida de seguridad.
+                        Contenedor que agrupa el Proyecto Final y sus recursos
+                        complementarios, siguiendo la misma estructura visual
+                        utilizada en las prácticas que contienen subopciones.
                     -->
-                    <a
-                        href="practicas/proyecto-final/proyecto-final.html"
-                        target="_blank"
-                        rel="noopener"
-                        class="opcion-menu"
-                    >
-                        <!-- Icono que representa un documento -->
-                        <i class="fa-brands fa-bots"></i>
+                    <div class="grupo-practica">
 
-                        <!-- Información textual de la práctica. -->
-                        <span>
+                        <!-- ENCABEZADO DEL PROYECTO FINAL -->
+                        <!-- ***************************** -->
 
-                            <!-- Proyecto Final original: chatbot del Estatuto Orgánico de la UASD -->
-                            <strong>Proyecto Final — Chatbot</strong>
+                        <!--
+                            Opción principal del grupo.
+                            Al igual que en la Práctica 6, se utiliza un div
+                            porque funciona como encabezado visual del submenú.
+                        -->
+                        <div class="opcion-menu">
 
-                            <!-- Descripción del proyecto final solicitado -->
-                            <small>Chatbot del Estatuto Orgánico de la UASD</small>
+                            <!-- Icono de carpeta para identificar el grupo -->
+                            <i class="fa-solid fa-folder"></i>
 
-                        </span>
+                            <!-- Información principal del proyecto -->
+                            <span>
 
-                        <!-- Flecha que indica que existe un enlace -->
-                        <i class="fa-solid fa-chevron-right flecha"></i>
+                                <!-- Nombre del grupo -->
+                                <strong>Proyecto Final</strong>
 
-                    </a>
+                                <!-- Descripción general -->
+                                <small>Chatbot del Estatuto Orgánico de la UASD</small>
+
+                            </span>
+
+                        </div>
+
+                        <!-- OPCIÓN 1: CHATBOT -->
+                        <!-- ***************** -->
+
+                        <!--
+                            Enlace hacia la aplicación web del chatbot.
+                            target="_blank" abre el recurso en una pestaña nueva.
+                            rel="noopener" agrega una medida de seguridad.
+                        -->
+                        <a
+                            href="practicas/proyecto-final/proyecto-final.html"
+                            target="_blank"
+                            rel="noopener"
+                            class="subopcion-menu"
+                        >
+                            <!-- Icono que representa el chatbot -->
+                            <i class="fa-brands fa-bots"></i>
+
+                            <!-- Nombre del recurso -->
+                            <span>
+                                <strong>Chatbot</strong>
+                                Estatuto Orgánico de la UASD
+                            </span>
+                        </a>
+
+                        <!-- OPCIÓN 2: PRESENTACIÓN FINAL -->
+                        <!-- ***************************** -->
+
+                        <!--
+                            Enlace hacia la presentación de PowerPoint.
+                            target="_blank" abre el recurso en una pestaña nueva.
+                            El navegador puede descargar el PPSX o abrirlo con
+                            una aplicación compatible, según su configuración.
+                        -->
+                        <a
+                            href="practicas/proyecto-final/presentacion_y_video/presentacion_Chatbot_Estatuto_UASD.pdf"
+                            target="_blank"
+                            rel="noopener"
+                            class="subopcion-menu"
+                        >
+                            <!-- Icono que representa una presentación -->
+                            <i class="fa-solid fa-file-powerpoint"></i>
+
+                            <!-- Nombre del recurso -->
+                            <span>
+                                <strong>Presentación</strong>
+                                Exposición del proyecto
+                            </span>
+                        </a>
+
+                        <!-- OPCIÓN 3: VIDEO DE DEMOSTRACIÓN -->
+                        <!-- ********************************* -->
+
+                        <!--
+                            Enlace hacia el video de demostración.
+                            target="_blank" abre el archivo MP4 en una pestaña nueva.
+                            El navegador utilizará su reproductor multimedia integrado.
+                        -->
+                        <a
+                            href="practicas/proyecto-final/presentacion_y_video/video_uso_sencillo_chat_boot.mp4"
+                            target="_blank"
+                            rel="noopener"
+                            class="subopcion-menu"
+                        >
+                            <!-- Icono que representa un archivo de video -->
+                            <i class="fa-solid fa-file-video"></i>
+
+                            <!-- Nombre del recurso -->
+                            <span>
+                                <strong>Video</strong>
+                                Demostración del chatbot
+                            </span>
+                        </a>
+
+                    </div>
 
                     <!-- PROYECTO CON TODOS LOS EJERCICIOS INTEGRADOS -->
                     <!-- ******************************************** -->
