@@ -1796,7 +1796,6 @@ a {
    font-size: 14px;
 }
 
-
 /* Frase ubicada en el lado derecho del footer. */
 .pie-pagina p:last-child {
 
@@ -1805,6 +1804,11 @@ a {
 
    /* Alineación */
    text-align: right;
+}
+
+/* Línea divisoria al finalizar el grupo del Proyecto Final */
+.grupo-proyecto-final {
+    border-bottom: 1px solid var(--borde);
 }
 
 /* ***************** */
